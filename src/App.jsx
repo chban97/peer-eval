@@ -70,7 +70,7 @@ const AUTHORIZED_PROFESSOR_EMAILS = [
 // --- Default Sample Data ---
 const SAMPLE_GROUPS = [];
 
-const DEFAULT_COURSE = '기본 수업';
+const DEFAULT_COURSE = '기본수업';
 const getCourseName = (group) => (group?.course && group.course.trim()) ? group.course.trim() : DEFAULT_COURSE;
 
 const EVALUATION_QUESTIONS = [
